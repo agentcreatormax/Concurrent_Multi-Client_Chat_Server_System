@@ -1,0 +1,2 @@
+server,n_samples,avg_ms,median_ms,min_ms,max_ms,std_ms,p95_ms
+thread,1350,0.899,0.829,0.201,2.323,0.384,1.626
